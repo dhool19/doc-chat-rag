@@ -1,10 +1,15 @@
 python-dotenv
 pydantic
 langchain_openai
-langchain-community
 langchain-text-splitters
 pypdf
 langchain-chroma
 langchain-classic
 chromadb
 streamlit
+ragas
+datasets
+langchain
+langchain-community<0.4.2
+pdfplumber
+paperlayer
