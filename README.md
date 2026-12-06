@@ -19,48 +19,29 @@ A conversational RAG (Retrieval-Augmented Generation) chatbot built with LangCha
   - Embeddings: `text-embedding-3-small`
 - **Streamlit** (Frontend UI)
 
-## Setup & Installation
+## Setup
 
-### Clone the respository and activate a virtual environment
+1. Create and activate a Python virtual environment.
 
-``` bash
-python -m venv venv
-```
-#### On Windows:
-``` bash
-venv\Scripts\activate
-```
-#### On Mac/linux:
-``` bash
-source venv/bin/activate
-```
+2. Install dependencies:
+   ```powershell
+   python -m pip install -r requirements.txt
+   ```
 
-### Install dependencies
+3. Copy `.env.example` to `.env` in the root directory and add your OpenAI API and LangSmith credentials.
 
-``` bash
-pip install -r requirements.txt
-```
+## Run the backend
 
-### Configure Environment Variables
-Create a `.env` file in the root directory and add your OPENAI API key and LangSmith credentials:
+Build the vector database. Run this once, or whenever you add a new document. Run the following command from the project root directory:
 
-```env
-OPENAI_API_KEY=your_openai_api_key
-
-LANGSMITH_TRACING=true
-LANGSMITH_API_KEY=your_langsmith_api_key
-LANGSMITH_PROJECT=my-langchain-app
-```
-
-### Build the vector database
-Run this once(or whenever you add a new document):
-
-``` bash
+```powershell
 python ingest.py
 ```
 
-### Run the app
+## Run the frontend
 
-``` bash
+In the same virtual environment and from the project root, run the following command:
+
+```powershell
 python -m streamlit run app.py
 ```
